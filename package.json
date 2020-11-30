@@ -6,8 +6,8 @@
   "scripts": {
     "lint": "eslint .vuepress",
     "lint:fix": "eslint .vuepress --fix",
-    "dev": "vuepress dev",
-    "build": "vuepress build",
+    "dev": "node init && vuepress dev",
+    "build": "node init && vuepress build",
     "deploy": "vuepress build && sh scripts/deploy.sh"
   },
   "keywords": [],
@@ -22,6 +22,7 @@
   },
   "dependencies": {
     "@saeris/vue-spinners": "^1.0.8",
+    "axios": "^0.21.0",
     "bootstrap-vue": "^2.19.0",
     "vee-validate": "^3.4.5",
     "vue2-smooth-scroll": "^1.5.0",
