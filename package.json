@@ -7,7 +7,7 @@
     "test"
   ],
   "scripts": {
-    "dev": "lite-server",
+    "dev": "node init && lite-server",
     "truffle:console": "truffle develop",
     "truffle:compile": "scripts/compile.sh",
     "truffle:test": "npm run truffle:compile && scripts/test.sh",
